@@ -1,0 +1,176 @@
+{
+ "boards": [
+  {
+   "name": "أدوات ويب",
+   "desc": "أدوات ويب مجانية تشتغل في المتصفح من غير تسجيل ولا رفع: مولّد QR، منسّق JSON، تحويل صور HEIC وWebP، ضغط الصور، وحاسبة كلمات."
+  },
+  {
+   "name": "كتب مجانية",
+   "desc": "كتب PDF مجانية بتحميل مباشر: كتب إسلامية وتفسير وحديث، مراجع دراسية للطب والهندسة والصيدلة والحاسبات، ومصادر بحث علمي مسموح تحميلها."
+  },
+  {
+   "name": "تلاوات وقرآن",
+   "desc": "القرآن الكريم بالصوت وتلاوة آية بآية، مواقيت الصلاة والتاريخ الهجري، أذكار الصباح والمساء وسبحة إلكترونية — كلها بدون إنترنت بعد التحميل."
+  },
+  {
+   "name": "برامج ويندوز",
+   "desc": "برامج ويندوز مجانية بملف واحد بدون تثبيت معقّد: أوتو كليكر، حذف آمن للملفات، أدوات PDF والصور والفيديو."
+  },
+  {
+   "name": "أدوات PDF والصور",
+   "desc": "دمج وتقسيم وضغط ملفات PDF، وتحويل الصور إلى PDF أو PDF إلى صور — كله في المتصفح والملفات مش بتترفع على أي سيرفر."
+  }
+ ],
+ "pins": [
+  {
+   "img": "01-qr.png",
+   "board": "أدوات ويب",
+   "title": "مولّد رموز QR مجاني — يتنزّل PNG على جهازك",
+   "desc": "رابط أو نص أو شبكة واي فاي أو إيميل، ويتحوّل رمز QR ثابت ما ينتهيش. يشتغل في المتصفح بدون تسجيل وبدون رفع.",
+   "url": "https://tools-library.pages.dev/qr-code-generator/",
+   "tags": "#QR #qrcode #أدوات_ويب #مكتبة_تولز",
+   "day": 1,
+   "full_desc": "رابط أو نص أو شبكة واي فاي أو إيميل، ويتحوّل رمز QR ثابت ما ينتهيش. يشتغل في المتصفح بدون تسجيل وبدون رفع.\n\n#QR #qrcode #أدوات_ويب #مكتبة_تولز"
+  },
+  {
+   "img": "02-json.png",
+   "board": "أدوات ويب",
+   "title": "منسّق JSON يقولك الخطأ في سطر كام",
+   "desc": "تنسيق أو تصغير JSON، ولما يحصل خطأ بيقولك رقم السطر والعمود بالظبط، مع بحث داخل النتيجة ونسخ بضغطة.",
+   "url": "https://tools-library.pages.dev/json-formatter/",
+   "tags": "#JSON #developer #أدوات_ويب #مكتبة_تولز",
+   "day": 2,
+   "full_desc": "تنسيق أو تصغير JSON، ولما يحصل خطأ بيقولك رقم السطر والعمود بالظبط، مع بحث داخل النتيجة ونسخ بضغطة.\n\n#JSON #developer #أدوات_ويب #مكتبة_تولز"
+  },
+  {
+   "img": "03-heic.png",
+   "board": "أدوات ويب",
+   "title": "HEIC to JPG in the browser (no upload)",
+   "desc": "iPhone photos as HEIC, turned into JPG that opens anywhere, including Windows. Free, no sign-up, and the files never leave the device.",
+   "url": "https://tools-library.pages.dev/heic-to-jpg/",
+   "tags": "#HEIC #JPG #photo #freetools",
+   "day": 3,
+   "full_desc": "iPhone photos as HEIC, turned into JPG that opens anywhere, including Windows. Free, no sign-up, and the files never leave the device.\n\n#HEIC #JPG #photo #freetools"
+  },
+  {
+   "img": "04-islamicbooks.png",
+   "board": "كتب مجانية",
+   "title": "كتب إسلامية PDF مجانًا — تحميل مباشر",
+   "desc": "تفسير وحديث وفقه وعقيدة وسيرة وتاريخ، كتب الأئمة الأعلام بصيغة PDF بتحميل مباشر بدون تسجيل.",
+   "url": "https://tools-library.pages.dev/islamic-books/",
+   "tags": "#كتب_إسلامية #PDF #كتب_مجانية #مكتبة_تولز",
+   "day": 2,
+   "full_desc": "تفسير وحديث وفقه وعقيدة وسيرة وتاريخ، كتب الأئمة الأعلام بصيغة PDF بتحميل مباشر بدون تسجيل.\n\n#كتب_إسلامية #PDF #كتب_مجانية #مكتبة_تولز"
+  },
+  {
+   "img": "05-research.png",
+   "board": "كتب مجانية",
+   "title": "أبحاث ومشاريع تخرج: مواضيع ومصادر مجانية",
+   "desc": "إزاي تختار موضوع البحث، أفكار جاهزة لكل كلية، مواقع أبحاث علمية مجانية مسموح تحميلها، وطريقة كتابة البحث من أول سطر لآخر مرجع.",
+   "url": "https://tools-library.pages.dev/research/",
+   "tags": "#بحث_علمي #مشروع_تخرج #مصادر #مكتبة_تولز",
+   "day": 3,
+   "full_desc": "إزاي تختار موضوع البحث، أفكار جاهزة لكل كلية، مواقع أبحاث علمية مجانية مسموح تحميلها، وطريقة كتابة البحث من أول سطر لآخر مرجع.\n\n#بحث_علمي #مشروع_تخرج #مصادر #مكتبة_تولز"
+  },
+  {
+   "img": "06-learn.png",
+   "board": "كتب مجانية",
+   "title": "Free textbooks and study sources",
+   "desc": "Open textbooks and official study sources for medicine, engineering, pharmacy, accounting and computing, with direct downloads and links to the free originals.",
+   "url": "https://tools-library.pages.dev/learn/",
+   "tags": "#textbooks #study #freeresources #pdf",
+   "day": 4,
+   "full_desc": "Open textbooks and official study sources for medicine, engineering, pharmacy, accounting and computing, with direct downloads and links to the free originals.\n\n#textbooks #study #freeresources #pdf"
+  },
+  {
+   "img": "07-quran.png",
+   "board": "تلاوات وقرآن",
+   "title": "القرآن الكريم بالصوت — تلاوة آية بآية",
+   "desc": "٦٠٤ صفحات، تلاوة آية بآية من ٣٠ قارئًا، والصفحة تتقلب لوحدها مع الصوت، وبيشتغل بدون إنترنت بعد التحميل.",
+   "url": "https://tools-library.pages.dev/quran/",
+   "tags": "#القرآن_الكريم #تلاوة #مصحف #مكتبة_تولز",
+   "day": 1,
+   "full_desc": "٦٠٤ صفحات، تلاوة آية بآية من ٣٠ قارئًا، والصفحة تتقلب لوحدها مع الصوت، وبيشتغل بدون إنترنت بعد التحميل.\n\n#القرآن_الكريم #تلاوة #مصحف #مكتبة_تولز"
+  },
+  {
+   "img": "08-prayer.png",
+   "board": "تلاوات وقرآن",
+   "title": "مواقيت الصلاة والتاريخ الهجري",
+   "desc": "مواقيت الفجر والظهر والعصر والمغرب والعشاء في مدينتك، والتاريخ الهجري، محسوبة على جهازك وبتشتغل بدون إنترنت.",
+   "url": "https://tools-library.pages.dev/prayer-times/",
+   "tags": "#مواقيت_الصلاة #التقويم_الهجري #أذان #مكتبة_تولز",
+   "day": 2,
+   "full_desc": "مواقيت الفجر والظهر والعصر والمغرب والعشاء في مدينتك، والتاريخ الهجري، محسوبة على جهازك وبتشتغل بدون إنترنت.\n\n#مواقيت_الصلاة #التقويم_الهجري #أذان #مكتبة_تولز"
+  },
+  {
+   "img": "09-athkar.png",
+   "board": "تلاوات وقرآن",
+   "title": "أذكار الصباح والمساء بعدّاد",
+   "desc": "أذكار الصباح والمساء بعدّاد لكل ذكر، سبحة إلكترونية، أسماء الله الحسنى بالترتيب، وأدعية من الكتاب والسنة.",
+   "url": "https://tools-library.pages.dev/islamic/",
+   "tags": "#أذكار #سبحة #أسماء_الله_الحسنى #مكتبة_تولز",
+   "day": 3,
+   "full_desc": "أذكار الصباح والمساء بعدّاد لكل ذكر، سبحة إلكترونية، أسماء الله الحسنى بالترتيب، وأدعية من الكتاب والسنة.\n\n#أذكار #سبحة #أسماء_الله_الحسنى #مكتبة_تولز"
+  },
+  {
+   "img": "10-clickmate.png",
+   "board": "برامج ويندوز",
+   "title": "أوتو كليكر ClickMate — ضغطات تلقائية",
+   "desc": "برنامج أوتو كليكر بملف واحد، بفاصل زمني تحدده، عربي وإنجليزي، بدون تثبيت معقّد.",
+   "url": "https://tools-library.pages.dev/clickmate/",
+   "tags": "#أوتو_كليكر #برامج_ويندوز #windows #مكتبة_تولز",
+   "day": 2,
+   "full_desc": "برنامج أوتو كليكر بملف واحد، بفاصل زمني تحدده، عربي وإنجليزي، بدون تثبيت معقّد.\n\n#أوتو_كليكر #برامج_ويندوز #windows #مكتبة_تولز"
+  },
+  {
+   "img": "11-shredmate.png",
+   "board": "برامج ويندوز",
+   "title": "ShredMate — امسح الملف نهائيًا",
+   "desc": "حذف آمن للملفات بحيث ما ترجعش بعد الحذف. برنامج ويندوز بملف واحد بدون تثبيت.",
+   "url": "https://tools-library.pages.dev/shredmate/",
+   "tags": "#حذف_الملفات #privacy #windows #مكتبة_تولز",
+   "day": 4,
+   "full_desc": "حذف آمن للملفات بحيث ما ترجعش بعد الحذف. برنامج ويندوز بملف واحد بدون تثبيت.\n\n#حذف_الملفات #privacy #windows #مكتبة_تولز"
+  },
+  {
+   "img": "12-windows.png",
+   "board": "برامج ويندوز",
+   "title": "Free Windows tools, one file each",
+   "desc": "Small Windows programs with no installer and no account: auto clicker, secure file shredder, PDF and image tools, video trim and compress.",
+   "url": "https://tools-library.pages.dev/en/",
+   "tags": "#windows #freetools #software #pdf",
+   "day": 4,
+   "full_desc": "Small Windows programs with no installer and no account: auto clicker, secure file shredder, PDF and image tools, video trim and compress.\n\n#windows #freetools #software #pdf"
+  },
+  {
+   "img": "13-merge.png",
+   "board": "أدوات PDF والصور",
+   "title": "دمج ملفات PDF في ملف واحد",
+   "desc": "اجمع كذا ملف PDF في ملف واحد بالترتيب اللي تحبه. الملفات مش بتترفع على أي سيرفر، والشغل كله على جهازك.",
+   "url": "https://tools-library.pages.dev/merge-pdf/",
+   "tags": "#PDF #دمج_PDF #أدوات_PDF #مكتبة_تولز",
+   "day": 1,
+   "full_desc": "اجمع كذا ملف PDF في ملف واحد بالترتيب اللي تحبه. الملفات مش بتترفع على أي سيرفر، والشغل كله على جهازك.\n\n#PDF #دمج_PDF #أدوات_PDF #مكتبة_تولز"
+  },
+  {
+   "img": "14-compress.png",
+   "board": "أدوات PDF والصور",
+   "title": "ضغط PDF وشوف الفرق قبل وبعد",
+   "desc": "قلّل حجم ملف PDF، وشوف الحجم قبل وبعد وكام اتوفّر، وبعدين نزّل. من غير رفع ولا تثبيت.",
+   "url": "https://tools-library.pages.dev/compress-pdf/",
+   "tags": "#PDF #ضغط_ملفات #أدوات_PDF #مكتبة_تولز",
+   "day": 3,
+   "full_desc": "قلّل حجم ملف PDF، وشوف الحجم قبل وبعد وكام اتوفّر، وبعدين نزّل. من غير رفع ولا تثبيت.\n\n#PDF #ضغط_ملفات #أدوات_PDF #مكتبة_تولز"
+  },
+  {
+   "img": "15-photospdf.png",
+   "board": "أدوات PDF والصور",
+   "title": "Photos into one PDF, free",
+   "desc": "JPG, PNG and WebP images into one PDF, in your order, at the page size you pick. Nothing is uploaded.",
+   "url": "https://tools-library.pages.dev/images-to-pdf/",
+   "tags": "#PDF #photos #freetools #pdf",
+   "day": 4,
+   "full_desc": "JPG, PNG and WebP images into one PDF, in your order, at the page size you pick. Nothing is uploaded.\n\n#PDF #photos #freetools #pdf"
+  }
+ ]
+}
